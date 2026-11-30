@@ -1,0 +1,11 @@
+《오독의 미학: AI 비평 실험실》 GitHub Pages 배포 안내
+
+1. ZIP 압축을 새 폴더에 풉니다. index.html, style.css, .nojekyll, site_A01~site_A15가 같은 위치에 있어야 합니다.
+2. GitHub Desktop(https://desktop.github.com/)에서 해당 폴더를 로컬 저장소로 추가합니다. Git 저장소가 아니라면 생성 옵션을 이용합니다. 저장소 이름은 misreading-ai-archive 권장.
+3. 전체 파일을 커밋하고 Publish repository를 누릅니다. 공개 동의를 확인한 뒤 무료 계정이라면 공개 저장소로 설정합니다.
+4. GitHub 저장소 Settings → Pages → Build and deployment → Deploy from a branch → main → / (root) → Save.
+5. Pages에 표시되는 실제 URL을 확인한 뒤 로그인하지 않은 스마트폰으로 접속을 검증합니다.
+6. QR: 통합 주소 및 기본 주소/site_A01/ ~ /site_A15/ 를 사용합니다. 주소와 폴더 이름을 유지하면 업데이트 시 QR 재인쇄가 불필요합니다.
+
+작가명은 전달된 명단대로 반영. A01 구명희(원본 GPT 구명회), A05 노정숙(원본 GPT 표지 박경수, A04와 중복)은 공개 전 확인 필요.
+원본 PDF 전체 페이지 이미지(1,449쪽)는 기존 파일 그대로 유지했습니다. PDF 파일 자체는 미포함입니다. 공개 전 작가 및 작품 이미지와 정정 내용 공개 동의 확인.
